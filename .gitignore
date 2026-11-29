@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.log
+
+# Notes from another project, not part of this repo
+REALTIME_AI_OPTIMIZATION.md

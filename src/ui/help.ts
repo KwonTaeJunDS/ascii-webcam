@@ -1,0 +1,1 @@
+export const HELP=`KEYS\n\nEnter    시작 화면 → 촬영 화면\n← / →    시작 화면 카메라 변경\nSpace    원본 웹캠 ↔ ASCII\n1 2 3 4  COLOR / MATRIX / BINARY / TERMINAL\nG        글리치 버스트\nZ hold   픽셀 해체\nP        파티클 ON / OFF\nU        파티클 방향 반전\nM        좌우 반전\nD        튜닝 / 성능 패널\nH        도움말\nF        전체화면\n\n👍 원본 전환 · ✌ 모드 · ✊ 글리치\n✋ 픽셀 해체 · ☝ 파티클 반전\n\n휴대폰 촬영 전 D/H 닫기 · AE/AF 잠금`;
